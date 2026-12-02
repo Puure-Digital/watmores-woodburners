@@ -4,7 +4,7 @@
 Woodburner Installer King's Lynn | HETAS Registered | Watmore's Woodburners
 
 ## Meta Description
-HETAS registered wood burning stove installation in King's Lynn and west Norfolk. From £1,926 fully installed. Listed buildings and period properties covered. Free home survey.
+HETAS registered wood burning stove installation in King's Lynn and west Norfolk. From £2,226 fully installed. Listed buildings and period properties covered. Free home survey.
 
 ---
 
@@ -42,9 +42,9 @@ For west Norfolk's many rural properties — in villages like Castle Rising, Gay
 
 | Package | Stove | Fully Installed Price |
 |---|---|---|
-| Tiverton 5kW | Classic cast iron, ideal for rooms up to 60m³ | From £1,926 |
-| Stirling 5kW | Our most popular — clean modern lines | From £1,992 |
-| Framlingham 5kW | Contemporary look, larger glass door | From £2,040 |
+| Tiverton 5kW | Classic cast iron, ideal for rooms up to 60m³ | From £2,226 |
+| Stirling 5kW | Our most popular — clean modern lines | From £2,292 |
+| Framlingham 5kW | Contemporary look, larger glass door | From £2,340 |
 
 All prices are fully inclusive — stove, liner, hearth, labour, certificate, and building regs notification. No extras.
 
